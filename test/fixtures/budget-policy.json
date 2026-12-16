@@ -1,0 +1,11 @@
+{
+  "currency": "EUR",
+  "accounts": { "main": { "minBalance": 0 }, "savings": { "minBalance": 10000 } },
+  "rules": [
+    { "id": "payment-cap", "match": { "kind": "payment" }, "maxAmount": 50000, "requireIdempotencyKey": true },
+    { "id": "daily-spend", "match": { "kind": "payment" }, "window": { "period": "day", "maxAmount": 80000, "maxCount": 3 } },
+    { "id": "llm-month", "match": { "kind": "api_call", "provider": "openrouter" }, "maxUnits": 20000, "window": { "period": "month", "maxUnits": 50000, "maxAmount": 500 } },
+    { "id": "no-gambling", "match": { "category": "gambling" }, "deny": true },
+    { "id": "usd-refunds", "match": { "kind": "refund" }, "allowCurrencies": ["USD"] }
+  ]
+}

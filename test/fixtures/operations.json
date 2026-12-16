@@ -1,0 +1,6 @@
+[
+  { "id": "op-1", "kind": "payment", "amount": 30000, "currency": "EUR", "at": "2026-03-14T09:00:00Z", "account": "main", "idempotencyKey": "k1" },
+  { "id": "op-2", "kind": "payment", "amount": 60000, "currency": "EUR", "at": "2026-03-14T10:00:00Z", "account": "main", "idempotencyKey": "k2" },
+  { "id": "op-3", "kind": "payment", "amount": 19.99, "currency": "EUR", "at": "2026-03-14T11:00:00Z", "account": "main", "idempotencyKey": "k3" },
+  { "id": "op-4", "kind": "transfer", "amount": 45000, "currency": "EUR", "at": "2026-03-14T12:00:00Z", "account": "savings", "toAccount": "main" }
+]
